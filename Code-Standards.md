@@ -1,5 +1,4 @@
 Variables - lowerUpper{}
-
 Member Variables - mlowerUpper{}
 
 Functions - UpperUpper
